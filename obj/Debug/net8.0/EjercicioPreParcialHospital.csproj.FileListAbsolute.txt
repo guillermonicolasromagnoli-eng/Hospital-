@@ -1,0 +1,14 @@
+C:\Users\Guillermo\source\repos\EjercicioPreParcialHospital\EjercicioPreParcialHospital\obj\Debug\net8.0\EjercicioPreParcialHospital.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Guillermo\source\repos\EjercicioPreParcialHospital\EjercicioPreParcialHospital\obj\Debug\net8.0\EjercicioPreParcialHospital.AssemblyInfoInputs.cache
+C:\Users\Guillermo\source\repos\EjercicioPreParcialHospital\EjercicioPreParcialHospital\obj\Debug\net8.0\EjercicioPreParcialHospital.AssemblyInfo.cs
+C:\Users\Guillermo\source\repos\EjercicioPreParcialHospital\EjercicioPreParcialHospital\obj\Debug\net8.0\EjercicioPreParcialHospital.csproj.CoreCompileInputs.cache
+C:\Users\Guillermo\source\repos\EjercicioPreParcialHospital\EjercicioPreParcialHospital\bin\Debug\net8.0\EjercicioPreParcialHospital.exe
+C:\Users\Guillermo\source\repos\EjercicioPreParcialHospital\EjercicioPreParcialHospital\bin\Debug\net8.0\EjercicioPreParcialHospital.deps.json
+C:\Users\Guillermo\source\repos\EjercicioPreParcialHospital\EjercicioPreParcialHospital\bin\Debug\net8.0\EjercicioPreParcialHospital.runtimeconfig.json
+C:\Users\Guillermo\source\repos\EjercicioPreParcialHospital\EjercicioPreParcialHospital\bin\Debug\net8.0\EjercicioPreParcialHospital.dll
+C:\Users\Guillermo\source\repos\EjercicioPreParcialHospital\EjercicioPreParcialHospital\bin\Debug\net8.0\EjercicioPreParcialHospital.pdb
+C:\Users\Guillermo\source\repos\EjercicioPreParcialHospital\EjercicioPreParcialHospital\obj\Debug\net8.0\EjercicioPreParcialHospital.dll
+C:\Users\Guillermo\source\repos\EjercicioPreParcialHospital\EjercicioPreParcialHospital\obj\Debug\net8.0\refint\EjercicioPreParcialHospital.dll
+C:\Users\Guillermo\source\repos\EjercicioPreParcialHospital\EjercicioPreParcialHospital\obj\Debug\net8.0\EjercicioPreParcialHospital.pdb
+C:\Users\Guillermo\source\repos\EjercicioPreParcialHospital\EjercicioPreParcialHospital\obj\Debug\net8.0\EjercicioPreParcialHospital.genruntimeconfig.cache
+C:\Users\Guillermo\source\repos\EjercicioPreParcialHospital\EjercicioPreParcialHospital\obj\Debug\net8.0\ref\EjercicioPreParcialHospital.dll
